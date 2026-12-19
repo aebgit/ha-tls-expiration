@@ -1,7 +1,7 @@
 """Konstanten für TLS Restlaufzeit."""
 from datetime import timedelta
 
-DOMAIN = "tls_restlaufzeit"
+DOMAIN = "tls_expiration"
 DEFAULT_PORT = 443
 CONF_HOST = "host"
 CONF_PORT = "port"
