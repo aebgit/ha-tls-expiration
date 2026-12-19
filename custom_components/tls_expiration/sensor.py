@@ -30,6 +30,7 @@ class TlsRemainingSensor(CoordinatorEntity[CertCoordinator], SensorEntity):
 
     _attr_has_entity_name = True
     _attr_name = "Zertifikat Restlaufzeit"
+    _attr_icon = "mdi:certificate-outline"
     _attr_device_class = SensorDeviceClass.DURATION
     _attr_native_unit_of_measurement = UnitOfTime.DAYS
     _attr_state_class = SensorStateClass.MEASUREMENT
