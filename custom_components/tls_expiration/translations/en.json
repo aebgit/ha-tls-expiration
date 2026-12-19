@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "AEB HA TLS Certificate Expiration",
+        "title": "Monitor TLS certificate",
         "description": "Host and port of the server whose certificate should be monitored.",
         "data": {
           "host": "Hostname",

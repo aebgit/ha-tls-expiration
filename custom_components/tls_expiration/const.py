@@ -1,4 +1,4 @@
-"""Konstanten für TLS Restlaufzeit."""
+"""Konstanten für AEB HA TLS Certificate Expiration."""
 from datetime import timedelta
 
 DOMAIN = "tls_expiration"
