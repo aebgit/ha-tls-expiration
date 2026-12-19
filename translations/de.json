@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TLS-Zertifikat überwachen",
+        "description": "Host und Port des Servers, dessen Zertifikat überwacht werden soll.",
+        "data": {
+          "host": "Hostname",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung oder Zertifikatsabruf fehlgeschlagen"
+    },
+    "abort": {
+      "already_configured": "Dieser Host ist bereits eingerichtet"
+    }
+  }
+}

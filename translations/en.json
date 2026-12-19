@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Monitor TLS certificate",
+        "description": "Host and port of the server whose certificate should be monitored.",
+        "data": {
+          "host": "Hostname",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Connection or certificate retrieval failed"
+    },
+    "abort": {
+      "already_configured": "This host is already configured"
+    }
+  }
+}
