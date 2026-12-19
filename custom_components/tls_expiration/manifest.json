@@ -1,7 +1,7 @@
 {
   "domain": "tls_expiration",
-  "name": "HA TLS Expiration",
-  "codeowners": ["@DEIN_GITHUB_USER"],
+  "name": "AEB HA TLS Certificate Expiration",
+  "codeowners": ["@aebgit"],
   "config_flow": true,
   "documentation": "https://github.com/aebgit/ha-tls-expiration",
   "integration_type": "service",

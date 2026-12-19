@@ -1,4 +1,4 @@
-# TLS Zertifikat Restlaufzeit
+# AEB HA TLS Certificate Expiration
 
 Home-Assistant-Integration, die die **Restlaufzeit von TLS-Zertifikaten in Tagen** anzeigt.
 Mehr nicht: keine Trust-Chain-, Hostnamen- oder Aussteller-Prüfung.
@@ -7,8 +7,8 @@ Mehr nicht: keine Trust-Chain-, Hostnamen- oder Aussteller-Prüfung.
 
 1. HACS → Drei-Punkte-Menü → **Benutzerdefinierte Repositories**
 2. URL `https://github.com/aebgit/ha-tls-expiration` eintragen, Kategorie **Integration**
-3. „TLS Zertifikat Restlaufzeit“ installieren und Home Assistant neu starten
-4. Einstellungen → Geräte & Dienste → Integration hinzufügen → „TLS Zertifikat Restlaufzeit“
+3. „AEB HA TLS Certificate Expiration“ installieren und Home Assistant neu starten
+4. Einstellungen → Geräte & Dienste → Integration hinzufügen → „AEB HA TLS Certificate Expiration“
 
 ## Einrichtung
 
